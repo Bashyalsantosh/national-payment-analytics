@@ -15,8 +15,9 @@ An educational end-to-end data engineering and analytics project built using syn
 - Visualize analytical KPIs using Streamlit.
 
 ## Architecture
-Synthetic Data Generator
-          |
+
+
+Synthetic Data Generator          |
           v
      Raw CSV (Bronze)
           |
