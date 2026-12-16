@@ -159,3 +159,16 @@ python -m pytest -v
 **Bashyalsantosh**
 
 GitHub: https://github.com/Bashyalsantosh
+## Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard 01](screenshots/dashboard-01.jpeg)
+
+### Dashboard Analysis
+![Dashboard 02](screenshots/dashboard-02.jpeg)
+
+![Dashboard 03](screenshots/dashboard-03.jpeg)
+
+![Dashboard 04](screenshots/dashboard-04.jpeg)
+
+![Dashboard 05](screenshots/dashboard-05.jpeg)
