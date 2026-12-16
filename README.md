@@ -2,7 +2,7 @@
 
 An educational end-to-end data engineering and analytics project built using synthetic Nepal payment transaction data.
 
-> **Disclaimer:** This project uses synthetic data for educational purposes. It is not an official Nepal Rastra Bank system and does not contain real customer payment records.
+
 
 ## Project Objectives
 
@@ -15,27 +15,13 @@ An educational end-to-end data engineering and analytics project built using syn
 - Visualize analytical KPIs using Streamlit.
 
 ## Architecture
+## Architecture
 
+### End-to-End Data Pipeline
 
-Synthetic Data Generator          |
-          v
-     Raw CSV (Bronze)
-          |
-          v
-   Python + Pandas
-          |
-          v
-   Clean CSV (Silver)
-          |
-          v
- PostgreSQL Warehouse (Gold)
-          |
-          v
-      SQL Analytics
-          |
-          v
-   Streamlit Dashboard
+<img width="822" height="1628" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/131a6e71-1d04-42fb-8f2f-c2c6ff9a3da8" />
 
+```text
 Synthetic Data Generator
           |
           v
@@ -55,6 +41,8 @@ Synthetic Data Generator
           |
           v
    Streamlit Dashboard
+
+
 
 ## Technology Stack
 
